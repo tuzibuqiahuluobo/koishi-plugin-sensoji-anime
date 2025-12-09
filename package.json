@@ -1,0 +1,46 @@
+{
+  "name": "koishi-plugin-sensoji-anime",
+  "version": "1.1.1",
+  "description": "一个二次元风格的求签插件，支持通过图片api生成精美的求签图片。",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "author": "tuzibuqiahuluobo <2672172829@qq.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/tuzibuqiahuluobo/koishi-plugin-sensoji-anime",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tuzibuqiahuluobo/koishi-plugin-sensoji-anime.git"
+  },
+  "keywords": [
+    "koishi",
+    "plugin",
+    "fortune",
+    "sensoji",
+    "anime",
+    "image"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.17.0"
+  },
+  "koishi": {
+    "description": {
+      "zh": "二次元风格的求签插件，支持通过图片api生成精美的求签图片。"
+    },
+    "service": {
+      "required": [
+        "puppeteer",
+        "http"
+      ]
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
